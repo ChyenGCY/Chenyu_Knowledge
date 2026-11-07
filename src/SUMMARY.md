@@ -158,6 +158,26 @@
 - [Color Vision and Color Features](courses/me6406-machine-vision/color.md)
 - [Neural Networks for Machine Vision](courses/me6406-machine-vision/neural-networks.md)
 
+# CS 6476 Computer Vision
+
+- [Overview](courses/cs6476-computer-vision/README.md)
+- [Images as Functions and Linear Filtering](courses/cs6476-computer-vision/01-images-as-functions-and-filtering.md)
+- [Templates, Edges and the Hough Transform](courses/cs6476-computer-vision/02-templates-edges-and-hough-transform.md)
+- [Frequency Domain and Aliasing](courses/cs6476-computer-vision/03-frequency-domain-and-aliasing.md)
+- [Cameras, Perspective and Stereo Geometry](courses/cs6476-computer-vision/04-cameras-perspective-and-stereo.md)
+- [Camera Parameters and Calibration](courses/cs6476-computer-vision/05-camera-parameters-and-calibration.md)
+- [Homographies and Two-View Geometry](courses/cs6476-computer-vision/06-homographies-and-two-view-geometry.md)
+- [Interest Points and Scale](courses/cs6476-computer-vision/07-interest-points-and-scale.md)
+- [Descriptors, Matching and Robust Fitting](courses/cs6476-computer-vision/08-descriptors-matching-and-robust-fitting.md)
+- [Photometry and Shape from Shading](courses/cs6476-computer-vision/09-photometry-and-shape-from-shading.md)
+- [Motion, Optical Flow and Feature Tracking](courses/cs6476-computer-vision/10-motion-optical-flow-and-feature-tracking.md)
+- [Tracking as Inference: Kalman and Particle Filters](courses/cs6476-computer-vision/11-tracking-kalman-and-particle-filters.md)
+- [Generative Classifiers, PCA and Appearance Models](courses/cs6476-computer-vision/12-generative-classifiers-pca-and-appearance.md)
+- [Discriminative Classifiers and Visual Words](courses/cs6476-computer-vision/13-discriminative-classifiers-and-visual-words.md)
+- [Video Analysis, Activity and Hidden Markov Models](courses/cs6476-computer-vision/14-video-analysis-activity-and-hmms.md)
+- [Color, Segmentation and Binary Morphology](courses/cs6476-computer-vision/15-color-segmentation-and-morphology.md)
+- [Depth Sensing and Biological Vision](courses/cs6476-computer-vision/16-depth-sensing-and-biological-vision.md)
+
 # ECE 6601 Random Processes
 
 - [Overview](courses/ece6601-random-processes/README.md)
