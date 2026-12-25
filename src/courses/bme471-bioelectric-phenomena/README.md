@@ -2,7 +2,7 @@
 
 Nerve and muscle are electrical. Their signals are carried not by electrons in wires but by ions moving through electrolytes and across membranes only a few nanometres thick, and the same physics decides how an electrode records those signals or evokes new ones. This subsection builds that physics from the ground up: from field theory and ion transport, through the Hodgkin–Huxley membrane and the cable equation, to the electrochemistry of electrodes, the amplifiers that record biopotentials, and the rules for exciting tissue safely.
 
-The material follows a graduate course in bioelectric phenomena (BME 471, Part 1). Derivations are given in full where they explain *why* a result holds. Each chapter also keeps the sketches you should be able to draw from memory: in this subject a correct picture of where current flows is usually worth more than the algebra.
+The material follows a graduate course in bioelectric phenomena (BME 471, Parts 1 and 2). Derivations are given in full where they explain *why* a result holds. Each chapter also keeps the sketches you should be able to draw from memory: in this subject a correct picture of where current flows is usually worth more than the algebra.
 
 ## Chapters
 
@@ -16,6 +16,14 @@ The material follows a graduate course in bioelectric phenomena (BME 471, Part 1
 8. [Safe Stimulation and Waveform Design](safe-stimulation.md): charge-density limits, constant-current vs. constant-voltage stimulators, charge-balanced biphasic pulses, and electrode shape.
 9. [Biopotential Amplifiers](amplifiers.md): the op-amp, the instrumentation amplifier, 60 Hz common-mode interference and CMRR.
 10. [Electrical Stimulation of Excitable Tissue](excitation.md): the strength–duration curve, rheobase and chronaxie, accommodation, and the passive cable driven by an extracellular electrode.
+11. [The Compartment Model and the Activating Function](compartment-model-and-activating-function.md): the compartment model of an axon and the activating function for extracellular stimulation.
+12. [Selective Stimulation in the CNS](selective-stimulation-cns.md): which elements respond first in the central nervous system, and how waveform and frequency change selectivity.
+13. [Extracellular Recording and Fields](extracellular-recording-and-fields.md): recording single units, spike shape and sorting, and the field of a fiber from lumped monopoles.
+14. [Motor Units, the Neuromuscular Junction and EMG](motor-units-and-emg.md): the motor unit and the neuromuscular junction, needle and surface EMG, recruitment and fatigue.
+15. [Electric Fish, Electroreception and Magnetoreception](electric-fish-and-electroreception.md): the electric eel and other electric fish, and how they sense fields.
+16. [Electropathology and Electrical Safety](electrical-hazards-and-safety.md): electropathology, the effects of 60 Hz current, and electrical safety.
+17. [Tissue Impedance and Conductivity](tissue-impedance-and-conductivity.md): tissue impedance, skin and total-body impedance, and the four-electrode method for conductivity.
+18. [Bone, Piezoelectricity and Electrical Healing](bone-and-biological-fields.md): piezoelectricity in bone, its semiconductor junction, and electrical healing.
 
 ## Notation and Sign Conventions
 

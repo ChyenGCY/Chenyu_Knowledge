@@ -280,6 +280,14 @@
 - [Safe Stimulation and Waveform Design](courses/bme471-bioelectric-phenomena/safe-stimulation.md)
 - [Biopotential Amplifiers](courses/bme471-bioelectric-phenomena/amplifiers.md)
 - [Electrical Stimulation of Excitable Tissue](courses/bme471-bioelectric-phenomena/excitation.md)
+- [The Compartment Model and the Activating Function](courses/bme471-bioelectric-phenomena/compartment-model-and-activating-function.md)
+- [Selective Stimulation in the CNS](courses/bme471-bioelectric-phenomena/selective-stimulation-cns.md)
+- [Extracellular Recording and Fields](courses/bme471-bioelectric-phenomena/extracellular-recording-and-fields.md)
+- [Motor Units, the Neuromuscular Junction and EMG](courses/bme471-bioelectric-phenomena/motor-units-and-emg.md)
+- [Electric Fish, Electroreception and Magnetoreception](courses/bme471-bioelectric-phenomena/electric-fish-and-electroreception.md)
+- [Electropathology and Electrical Safety](courses/bme471-bioelectric-phenomena/electrical-hazards-and-safety.md)
+- [Tissue Impedance and Conductivity](courses/bme471-bioelectric-phenomena/tissue-impedance-and-conductivity.md)
+- [Bone, Piezoelectricity and Electrical Healing](courses/bme471-bioelectric-phenomena/bone-and-biological-fields.md)
 
 # Neural Control of Movement
 
